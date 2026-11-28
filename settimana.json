@@ -3,7 +3,7 @@
   "mensa" : { "primo" : "Pasta e lenticchie",
                "secondo" : "Ricotta o mozzarella o scamorza",
                "contorno" : "Insalata" },
-  "compiti" : { "storia" : {"comando" : "Studiare pagine 14 e 15 (solo la società). Riprodurre la cartina e la linea del tempo su carta lucida. Ripetere i Micenei ",
+  "compiti" : { "storia" : {"comando" : "Fare il riassunto e la mappa studiando pagine 14 e 15 (solo la società). Riprodurre la cartina e la linea del tempo su carta lucida. Ripetere i Micenei ",
                "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/storia1.jpg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/storia2.jpg"}
 				}},
 "martedì" : {"giorno"   : "01/12/2026",
