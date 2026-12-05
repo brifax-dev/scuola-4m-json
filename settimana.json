@@ -21,6 +21,7 @@
                "immagini" : ""}, "italiano" : {"comando" : "Fare sul quaderno il disegno delle pagine 10-11 e svolgere le attività ",
                "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano1.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano2.jpeg"},
 	   			"grammatica" : {"comando" : "Ripetere il verbo avere e le tre coniugazioni",
+               "immagini" : ""},"geografia" : {"comando" : "Studiare sul quaderno",
                "immagini" : ""}
                }},
 "giovedì" : {"giorno"   : "10/12/2026",
