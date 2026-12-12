@@ -4,7 +4,7 @@
                "secondo" : "Stella d'oro di Natale (Frittata a spicchi)",
                "contorno" : "Spinaci all'olio" },
   "compiti" : { "italiano" : {"comando" : "Imparare la poesia",
-               "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano1.jpeg"},
+               "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano1.jpeg"}
 				}},
 "martedì" : {"giorno"   : "15/12/2026",
   "comunicazioni"    : "",
