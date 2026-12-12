@@ -25,7 +25,7 @@
   "mensa" : { "primo" : "Risotto delicato allo zafferano",
                "secondo" : "Bocconcini di merluzzo o platessa dorati al forno",
                "contorno" : "Pisellini finissimi saltati" },
-  "compiti" : {"storia" : {"comando" : "Ripetere pagine 14 e 15 e studirae pagina 16",
+  "compiti" : {"storia" : {"comando" : "Ripetere pagine 14 e 15 e studiare pagina 16",
                "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/storia1.jpg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/storia2.jpg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/storia3.jpeg"},
 	  			"geografia" : {"comando" : "Studiare sul quaderno approfondendo con le pagine del libro 36-37",
                "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/geografia1.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/geografia2.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/geografia3.jpeg"}
