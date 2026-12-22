@@ -34,7 +34,7 @@
                "immagini" : ""},
 	  			"grammatica" : {"comando" : "Terminare da pag. 53 a pag. 61. Ripetere benissimo i verbi.",
                "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica1.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica2.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica3.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica4.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica5.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica6.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica7.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica8.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/grammatica9.jpeg"},
-				  "italiano" : {"comando" : "Quaderno dei laboratori pag.20-21 sul quaderno. Copiare sul quaderno il testo horror fatto in classe. Leggere molto.",
+				"italiano" : {"comando" : "Quaderno dei laboratori pag.20-21 sul quaderno. Copiare sul quaderno il testo horror fatto in classe. Leggere molto.",
                "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano1.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano2.jpeg"}
  }},
 "venerdì" : {"giorno"   : "08/01/2027",
