@@ -37,7 +37,6 @@
 				  "italiano" : {"comando" : "Quaderno dei laboratori pag.20-21 sul quaderno. Copiare sul quaderno il testo horror fatto in classe. Leggere molto.",
                "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano1.jpeg,https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano2.jpeg"}
  }},
- }},
 "venerdì" : {"giorno"   : "08/01/2027",
   "comunicazioni"    : "",
   "mensa" : { "primo" : "Pasta integrale e patate",
