@@ -3,8 +3,7 @@
   "mensa" : { "primo" : "",
                "secondo" : "",
                "contorno" : "" },
-  "compiti" : { "italiano" : {"comando" : "Imparare la poesia",
-               "immagini" : "https://raw.githubusercontent.com/brifax-dev/scuola-4m-json/main/italiano1.jpeg"}
+  "compiti" : { 
 				}},
 "martedì" : {"giorno"   : "05/01/2027",
   "comunicazioni"    : "vacanza",
